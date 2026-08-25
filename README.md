@@ -1,4 +1,5 @@
 # CHIP-8 Emulator
+<img width="787" height="396" alt="Chip8" src="https://github.com/user-attachments/assets/120e49e8-07e7-464f-b3e6-d5786b62fdbe" />
 
 C + SDL2 CHIP-8 emulator. My first emulator.
 
